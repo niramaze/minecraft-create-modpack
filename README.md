@@ -3,7 +3,7 @@
 Kuratiertes Modpack fuer Minecraft 1.20.1 (Fabric): Create, Steam 'n' Rails, Valkyrien Skies und Erweiterungen. Die Mod-Liste steht in `create_modpack_modrinth_list.md`, das Skript `build_create_mrpack.ps1` baut daraus eine `.mrpack`-Datei fuer Modrinth. Die Mods selbst gehoeren ihren jeweiligen Autorinnen und Autoren.
 ## Lizenz
 
-Copyright (c) 2026 Nico Mazenauer ([niramaze](https://github.com/niramaze)).
+Copyright (c) 2026 [niramaze](https://github.com/niramaze).
 
 Freigegeben unter der **PolyForm Noncommercial License 1.0.0** ([LICENSE.md](LICENSE.md)):
 
